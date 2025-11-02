@@ -9,7 +9,7 @@ Technologies: Kotlin, Android Jetpack, Material Design 3
 Learning-oriented Android project demonstrating core development concepts through practical implementation rather than being a production-ready app.
 
 📚 Key Learning Demonstrations:
-MVVM Architecture • RecyclerView/Adapters • ViewBinding
+ • RecyclerView/Adapters • ViewBinding
 
 Material Design • Multi-density Resources • Error Handling
 
@@ -19,7 +19,7 @@ Kotlin, XML Layouts, Material Design 3, ConstraintLayout
 
 RecyclerView with Custom Adapters, ViewBinding, ViewHolder Pattern
 
-Resource Management (hdpi, mdpi, xhdpi), Localization (Arabic/English)
+Resource Management (hdpi, mdpi, xhdpi),
 
 Software Engineering:
 Clean Code Principles, MVVM Architecture, Problem-Solving
